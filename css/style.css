@@ -1,0 +1,131 @@
+/* إعدادات تصفير المسافات الافتراضية */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    min-height: 100vh;
+    background-color: hsl(257, 40%, 49%);
+    /* الخروج من مجلد css للوصول للصورة في المجلد الرئيسي */
+    background-image: url('../bg-desktop.svg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    padding: 40px 60px;
+}
+
+.main-wrapper {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+/* الشعار */
+.logo {
+    width: 200px;
+    margin-bottom: 50px;
+}
+
+/* توزيع العناصر الأساسية */
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.image-section {
+    flex: 1.2;
+}
+
+.mockup-img {
+    width: 100%;
+    height: auto;
+}
+
+.text-section {
+    flex: 0.8;
+}
+
+/* النصوص */
+h1 {
+    font-size: 2.5rem;
+    line-height: 1.4;
+    margin-bottom: 25px;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+/* الزر الأبيض */
+.btn-register {
+    padding: 15px 50px;
+    border-radius: 30px;
+    border: none;
+    background-color: white;
+    color: hsl(257, 40%, 49%);
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-register:hover {
+    background-color: hsl(300, 69%, 71%);
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* أيقونات السوشيال ميديا في الأسفل */
+.social-icons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.social-icons a {
+    color: white;
+    text-decoration: none;
+    border: 1px solid white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: hsl(300, 69%, 71%);
+    border-color: hsl(300, 69%, 71%);
+}
+
+/* تعديلات لشاشات الموبايل */
+@media (max-width: 768px) {
+    body {
+        background-image: url('../bg-mobile.svg');
+        padding: 30px;
+    }
+
+    .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+}
